@@ -16,11 +16,10 @@ Thumbs.db
 *.swp
 *.swo
 
-# Environment variables
+# Environment variables (keep the .example templates tracked)
 .env
-.env.local
-.env.debug
-.env*
+.env.*
+!.env.example
 
 # Project-specific
 cache
@@ -38,6 +37,7 @@ backend/data_in/*.txt
 
 # Database
 *.db
+*.db.demo
 *.sqlite3
 *.db-journal
 
